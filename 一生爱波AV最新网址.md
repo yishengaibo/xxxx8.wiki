@@ -3,9 +3,9 @@
 
 建议狼友Ctrl+D收藏本页面，本页随时更新最新地址，永远找到回家路
 
-最新地址1： https://13aibo.com/
+最新地址1： https://www.13aibo.com/
 
-永久地址： https://13aibo.com/
+永久地址： https://www.13aibo.com/
 
 邮箱找回：如果以上地址均不可用，请发任意邮件到 eoeing1814@mail.com 索取最新地址。
 
