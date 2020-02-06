@@ -7,9 +7,9 @@
 
 最新地址  [https://jiucaoni.com/](https://jiucaoni.com/XV/guochan/)  建议牢记收藏
 
-[https://jiucaoni.com](https://jiucaoni.com/XV/guochan/)  建议牢记收藏
+最新地址  [https://jiucaoni.com](https://jiucaoni.com/XV/guochan/)  建议牢记收藏
 
-[https://yaocaoni.com](https://jiucaoni.com/XV/guochan/)  建议牢记收藏
+永久地址  [https://yaocaoni.com](https://jiucaoni.com/XV/guochan/)  建议牢记收藏
 
 防封邮箱：yaocaoni@gmail.com _**(建议牢记收藏）**_
 
